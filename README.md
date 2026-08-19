@@ -13,6 +13,21 @@ I build **AI-powered products, full-stack applications, and cloud-native systems
 
 ---
 
+## 🎓 Capstone Research — MSE907 (Master of Software Engineering)
+
+**[FormFair](https://github.com/rukshanm123-art/formfair)** — static analysis of declared personal-name validation constraints in web-form markup.
+
+A form can satisfy WCAG 2.2 Level AA in full and still refuse a legitimate personal name. Conformance testing asks whether a field is perceivable, operable, understandable and robust; it does not ask whether the field can hold the name of the person filling it in. FormFair checks the second property — the macrons of te reo Māori, the apostrophe in O'Brien, the hyphen in Anne-Marie, names of a single letter.
+
+- **Method** — Design Science Research, reported against the ACM SIGSOFT Empirical Standards.
+- **Contribution** — character rules are decided from the character sets a `pattern` parses into, one character at a time, rather than by testing whether example names match. A pattern capped at three characters rejects every example name while excluding no character any of them needs, so example-matching attributes the wrong defect to the field.
+- **Rigour** — the rule catalogue, evaluation protocol, sampling frame and software instrument are each frozen at a tagged version before any evaluation data is collected. Annotations are sealed by cryptographic hash before the tool runs, and the held-out set is analysed exactly once.
+- **Honesty by construction** — where an expression falls outside the decidable subset the tool declines rather than approximating, and declines are reported alongside findings, so silence is never read as a clean result.
+
+`TypeScript (strict)` · `parse5` · `axe-core` · `Vitest` · `GitHub Actions`
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it is | Stack |
